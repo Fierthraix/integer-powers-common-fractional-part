@@ -1,0 +1,15 @@
+import AllBases
+open Mixed
+#print Works
+#print Pattern
+#print Classification
+#check shape
+#check degree_gap
+#check primitive_list
+#check scaled_list
+#check necessity
+#check sufficiency
+#check classification
+#print Common
+#print Catalogue
+#check all_bases

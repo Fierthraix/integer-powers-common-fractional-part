@@ -1,0 +1,27 @@
+Fresh build build/fresh.PA8n3B
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Conjugates.lean
+PowerRatio.lean
+PowerModuli.lean
+ThreePowers.lean
+IntegralDifferences.lean
+MixedRatio.lean
+MixedUniqueness.lean
+MixedDegree.lean
+MixedReduction.lean
+CubicSign.lean
+Signature.lean
+Shape.lean
+Candidates.lean
+GapPairs.lean
+Coordinates.lean
+Inside.lean
+Outside.lean
+PrimitiveList.lean
+Necessity.lean
+PairsExist.lean
+Classification.lean
+BaseRoots.lean
+AllBases.lean
+100 theorems audited. Axioms used: Classical.choice, Quot.sound, propext
+Axiom and example checks passed.

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Cite the AI-assisted formalization and the credited source questions; no priority claim is made."
+title: "Integer powers with a common nonzero fractional part"
+authors:
+  - name: "Fierthraix"
+    website: "https://github.com/Fierthraix"
+version: "0.1.0"
+license: Apache-2.0
+repository-code: "https://github.com/Fierthraix/integer-powers-common-fractional-part"
+keywords:
+  - Lean 4
+  - AI-assisted formalization

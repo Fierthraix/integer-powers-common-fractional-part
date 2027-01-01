@@ -1,0 +1,3 @@
+# Arithmetic claim 12, renewed 31 December 2026
+
+[Varun Vejalla, MSE 4737448](https://math.stackexchange.com/q/4737448), [Western Number Theory 023:16 p. 7](https://westcoastnumbertheory.org/wp-content/uploads/2024/12/problem-session-2023.pdf#page=7). Exhaust real bases whose integer powers share one nonzero fractional part for at least three distinct exponents. Continue the previously reserved problem, in particular closing the gap after Mixed.reduction. No overlap found on checking the original inventory and sibling claims. Posted examples are credited to the original contributors. No priority claim.

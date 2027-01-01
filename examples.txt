@@ -1,0 +1,30 @@
+def Mixed.Works : Set ℤ → Prop :=
+fun S => ∃ x, x ≠ 0 ∧ ∃ r, r ≠ 0 ∧ ∀ n ∈ S, Int.fract (x ^ n) = r
+def Mixed.Pattern : Set ℤ → Prop :=
+fun S =>
+  S.encard ≤ 2 ∨
+    ∃ d, d ≠ 0 ∧ (S = {-d, d, 2 * d} ∨ S = {-4 * d, d, 3 * d} ∨ S = {-9 * d, 4 * d, 5 * d} ∨ S = {-5 * d, 2 * d, 3 * d})
+def Mixed.Classification : Prop :=
+∀ (S : Set ℤ), 0 ∉ S → (Works S ↔ Pattern S)
+Mixed.shape {x : ℝ} (h : Signed x) (ne : |x| ≠ 1) : Shape x
+Mixed.degree_gap {l m n : ℕ} {x : ℝ} {A B : ℤ} (hl : 0 < l) (hm : 0 < m) (hn : m < n) (g : l.gcd (m.gcd n) = 1)
+  (ha : A ≠ 0) (hb : B ≠ 0) (hab : A ≠ B) (f : Sol l m n ↑A ↑B ↑x) : (minpoly ℤ ↑x).natDegree ≤ 3 ∧ |B - A| = 1
+Mixed.primitive_list {x : ℝ} {l m n : ℕ} (hl : 0 < l) (hm : 0 < m) (hn : m < n) (g : l.gcd (m.gcd n) = 1) (hx : x ≠ 0)
+  (e : Int.fract (x ^ m) = Int.fract (x ^ l)⁻¹) (d : Int.fract (x ^ n) = Int.fract (x ^ l)⁻¹)
+  (nz : Int.fract (x ^ m) ≠ 0) : list l m n
+Mixed.scaled_list {x : ℝ} {l m n : ℕ} (hl : 0 < l) (hm : 0 < m) (hn : m < n) (hx : x ≠ 0)
+  (e : Int.fract (x ^ m) = Int.fract (x ^ l)⁻¹) (d : Int.fract (x ^ n) = Int.fract (x ^ l)⁻¹)
+  (nz : Int.fract (x ^ m) ≠ 0) : scaled l m n
+Mixed.necessity {S : Set ℤ} (h : Works S) (z : 0 ∉ S) : Pattern S
+Mixed.sufficiency {S : Set ℤ} (z : 0 ∉ S) (h : Pattern S) : Works S
+Mixed.classification : Classification
+def Mixed.Common : ℝ → Set ℤ → Prop :=
+fun x S => x ≠ 0 ∧ ∃ r, r ≠ 0 ∧ ∀ i ∈ S, Int.fract (x ^ i) = r
+def Mixed.Catalogue : ℝ → Set ℤ → Prop :=
+fun x S =>
+  ∃ d,
+    d ≠ 0 ∧
+      (S = {-d, d, 2 * d} ∧ (x ^ d) ^ 2 = x ^ d + 1 ∨
+        (S = {-4 * d, d, 3 * d} ∨ S = {-9 * d, 4 * d, 5 * d}) ∧ 1 < x ^ d ∧ (x ^ d) ^ 3 = x ^ d + 1 ∨
+          S = {-5 * d, 2 * d, 3 * d} ∧ 1 < x ^ d ∧ (x ^ d) ^ 3 = (x ^ d) ^ 2 + 1)
+Mixed.all_bases {S : Set ℤ} {x : ℝ} (p : x ≠ 0) (z : 0 ∉ S) (s : 2 < S.encard) : Common x S ↔ Catalogue x S
